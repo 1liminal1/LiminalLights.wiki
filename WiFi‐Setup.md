@@ -37,15 +37,15 @@ Scan one of the QR codes below to directly download the recommended app for your
 
 1. 🌐 **Connect to your home WiFi** through the app
 2. 🎨 **Choose your effects** and customize colors
-3. 🎵 **Enable audio reactivity** for music sync
-4. 🏠 **Set up smart home integration** (Prism-32 and Prism-64 only)
+3. 🎵 **Pick an audio effect** for music sync
+4. 🏠 **Set up smart home integration**
 
 ## 🔧 Troubleshooting
 
 ### Common Issues and Solutions
 
 ❌ **Can't find the Access Point?**
-- Make sure your device is powered on and within 10 feet
+- Make sure your device is powered on and within 1 metre 
 - Try turning your Prism cube off and on again
 - Wait 30 seconds after power-on before searching
 
