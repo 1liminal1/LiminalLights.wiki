@@ -75,10 +75,10 @@ If you're still experiencing problems after trying the troubleshooting steps:
 
 Once connected, check out these guides:
 
-- 🎨 **[[WLED Configuration](https://claude.ai/chat/WLED-Setup)](WLED-Setup)** - Customize effects and patterns
-- 🖼️ **[[GIF Content Guide](https://claude.ai/chat/GIF-Setup)](GIF-Setup)** - Upload custom animations (Prism-32/64)
-- 🏠 **[[Smart Home Integration](https://claude.ai/chat/Smart-Home-Setup)](Smart-Home-Setup)** - Alexa & Home Assistant setup (Prism-32/64)
-- 🏠 **[[Back to Home](https://claude.ai/chat/Home)](Home)** - Return to main wiki
+- 🎨 [WLED Configuration](WLED-Setup) - Customize effects and patterns
+- 🖼️ [GIF Content Guide](GIF-Setup) - Upload custom animations (Prism-32/64)
+- 🏠 [Smart Home Integration](Smart-Home-Setup) - Alexa & Home Assistant setup (Prism-32/64)
+- 🏠 [Back to Home](Home) - Return to main wiki
 
 ---
 
