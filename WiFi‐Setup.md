@@ -24,12 +24,12 @@ Get your Prism LED cube connected to your wireless network and unlock smart feat
 Scan one of the QR codes below to directly download the recommended app for your device:
 
 ### iOS App
-📱 ![iOS WLED App QR Code](docs/images/iOS_WLED_App.png)
+📱 ![iOS WLED App QR Code](https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/iOS_WLED_App.png)
 
 *Scan with your iPhone camera to download*
 
 ### Android App  
-🤖 ![Android WLED App QR Code](docs/images/Android_WLED_App.png)
+🤖 ![Android WLED App QR Code](https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Android_WLED_App.png)
 
 *Scan with your Android camera to download*
 
