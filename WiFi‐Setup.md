@@ -69,8 +69,6 @@ If you're still experiencing problems after trying the troubleshooting steps:
 
 🐛 **[[Report an Issue](https://github.com/1liminal1/LiminalLights/issues)](https://github.com/1liminal1/LiminalLights/issues)** - We'll help you get connected!
 
-💬 **[[Join the Discussion](https://github.com/1liminal1/LiminalLights/discussions)](https://github.com/1liminal1/LiminalLights/discussions)** - Get help from the community
-
 ---
 
 ## 🔗 Next Steps
