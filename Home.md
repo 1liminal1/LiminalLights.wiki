@@ -7,7 +7,6 @@ Welcome to the official documentation for the Prism Audio Reactive LED Series - 
 The Prism series features four distinct cube models, each designed for different visual experiences - from compact WLED effects to high-resolution GIF displays. All models feature audio reactivity, custom colors, and that perfect gaming setup aesthetic.
 
 ## 📋 Model Lineup
-## 📋 Model Lineup
 
 ### [Audio Reactive Prism-8](Prism-8)
 - **LEDs:** 192 LEDs
