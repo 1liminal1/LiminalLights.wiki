@@ -64,4 +64,4 @@ Set up Alexa and Home Assistant integration for voice control and automation.
 
 ---
 
-*Last updated: [Date] | Version: 1.0*
+*Last updated: 08/09/2025 | Version: 1.0*
