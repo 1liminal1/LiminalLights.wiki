@@ -1,85 +1,99 @@
-# 📶 WiFi Setup Guide
+# 🖼️ GIF Setup Guide
 
-Get your Prism LED cube connected to your wireless network and unlock smart features, remote control, and more.
+Transform your Prism-32 or Prism-64 into a custom animation display with GIFs, logos, and visual content.
 
-## 🔌 Adding Your Device to WiFi
+## 🎯 What You'll Need
 
-### Step 1: Power On Your Device
-1. Make sure your Prism cube is plugged in and powered on
-2. Wait for the device to boot up (about 30 seconds)
+- **Prism-32 or Prism-64** (GIF support not available on Prism-8/16)
+- **WiFi connection** - Make sure your device is connected [WiFi Setup Guide](WiFi‐Setup)
+- **Computer or phone** to access the GIF Player interface
 
-### Step 2: Connect to Device Access Point
-1. 📱 Go to your iPhone or Android device's Wi-Fi settings
-2. 🔍 Look for one of these Access Point names (depending on your model):
-   - **Prism-8** (for Prism-8 models)
-   - **Prism-16** (for Prism-16 models) 
-   - **Prism-32** (for Prism-32 models)
-   - **Prism-64** (for Prism-64 models)
-   - **WLED-AP** (fallback name for any model)
+## 🔍 Step 1: Find Your GIF
 
-3. 🔐 Enter the password: **wled1234**
+Start by finding a GIF you'd like to display:
 
-## 📱 Installing and Setting Up the App
+- 🌐 **[Giphy.com](https://giphy.com/)** - Massive library of GIFs for every mood and theme
+- 🎨 **Create your own** - Use any GIF creation tool
+- 📂 **Use existing files** - Any GIF file you already have
 
-Scan one of the QR codes below to directly download the recommended app for your device:
+## ✂️ Step 2: Resize Your GIF
 
-### iOS App 📱
-<img src="https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/iOS_WLED_App.png" alt="iOS WLED App QR Code" width="250">
+All GIFs need to be resized to **128x128 pixels** for optimal display:
 
-*Scan with your iPhone camera to download*
+1. 🌐 Go to **[ezgif.com/resize](https://ezgif.com/resize)**
+2. 📁 Upload your chosen GIF
+3. 📐 Set dimensions to: **Width: 128** and **Height: 128**
+4. ✅ Click "Resize GIF!"
+5. 💾 Download the resized version
 
-### Android App 🤖
-<img src="https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Android_WLED_App.png" alt="Android WLED App QR Code" width="250">
+## 🎮 Step 3: Access the GIF Player
 
-*Scan with your Android camera to download*
+Open the WLED GIF Player interface:
 
-## ⚙️ Configuration Steps
+1. 🌐 Open your web browser
+2. 📍 Navigate to: `http://[YOUR_DEVICE_IP]/gifplayer.htm`
+   - Replace `[YOUR_DEVICE_IP]` with your Prism's IP address
+   - Example: `http://192.168.1.100/gifplayer.htm`
 
-1. 🌐 **Connect to your home WiFi** through the app
-2. 🎨 **Choose your effects** and customize colors
-3. 🎵 **Pick an audio effect** for music sync
-4. 🏠 **Set up smart home integration**
+💡 **Finding your device IP:** Check your router's connected devices or use the WLED app to find your Prism's IP address.
+
+## 📤 Step 4: Upload and Manage GIFs
+
+> ⚠️ **IMPORTANT STORAGE WARNING** ⚠️  
+> Your device has approximately **10MB total storage capacity**. Do NOT exceed this limit or your device may become unresponsive and require a factory reset. Monitor your storage usage in the GIF Player interface and delete unused GIFs regularly.
+
+### Adding New GIFs:
+1. 📂 **Drag and drop** your 128x128 GIF into the upload area, OR
+2. 🖱️ **Click to select** and browse for your file
+3. ⏳ Wait for upload to complete
+
+### Managing Your Library:
+- 🎬 **Show:** Click any GIF thumbnail to display it immediately
+- ❤️ **Save as Preset:** Right-click the GIF and select "Save As Preset" to add it to your favorites
+- 🗑️ **Delete:** Right-click and select "Delete" to remove unwanted GIFs
+- ⏸️ **Pause/Play:** Use the control buttons to pause or resume animations
+
+## 🎨 Pro Tips
+
+- **File Size:** Device has ~10MB total storage for all GIFs
+- **Frame Rate:** 15-20 fps works well for most content
+- **Content:** Simple animations often look better than complex ones
+- **Logos:** Static logos work great and don't strain the display
+- **Testing:** Always preview your GIF before saving as a preset
 
 ## 🔧 Troubleshooting
 
-### Common Issues and Solutions
+❌ **GIF won't upload?**
+- Check total storage usage (don't exceed 10MB total)
+- Ensure it's exactly 128x128 pixels
+- Try a different browser
 
-❌ **Can't find the Access Point?**
-- Make sure your device is powered on and within 1 metre 
-- Try turning your Prism cube off and on again
-- Wait 30 seconds after power-on before searching
+❌ **Can't access GIF Player?**
+- Verify your device's IP address
+- Make sure you're on the same WiFi network
+- Check that your Prism is powered on and connected
 
-❌ **Password not working?**
-- Double-check you're entering: **wled1234** (all lowercase)
-- Make sure there are no extra spaces
-
-❌ **App won't connect?**
-- Ensure you're connected to the Prism Access Point first
-- Try force-closing and reopening the app
-- Reset your device by unplugging for 10 seconds
-
-❌ **Can't connect to home WiFi?**
-- Verify your home WiFi password is correct
-- Make sure your network is 2.4GHz (5GHz not supported)
-- Try moving closer to your router during setup
+❌ **GIF looks distorted?**
+- Double-check the 128x128 pixel dimensions
+- Try reducing the frame rate
+- Simplify the animation content
 
 ## 🆘 Still Having Issues?
 
-If you're still experiencing problems after trying the troubleshooting steps:
+If you're experiencing problems with GIF setup:
 
-🐛 [Report an Issue](https://github.com/1liminal1/LiminalLights/issues) - We'll help you get connected!
+🐛 [Report an Issue](https://github.com/1liminal1/LiminalLights/issues) - We'll help you get your animations running!
 
 ---
 
 ## 🔗 Next Steps
 
-Once connected, check out these guides:
+Once you've mastered GIF setup, explore these guides:
 
-- 🎨 [WLED Configuration](WLED-Setup) - Customize effects and patterns
-- 🖼️ [GIF Content Guide](GIF-Setup) - Upload custom animations (Prism-32/64)
-- 🏠 [Smart Home Integration](Smart-Home-Setup) - Alexa & Home Assistant setup
+- 🎨 [WLED Configuration](WLED-Setup) - Mix GIFs with WLED effects
+- 🏠 [Smart Home Integration](Smart-Home-Setup) - Automate your displays  
 - 🏠 [Back to Home](Home) - Return to main wiki
 
 ---
 
-*Having trouble? Don't hesitate to reach out - we're here to help! 🚀*
+*Ready to bring your Prism to life with custom animations! 🎬*
