@@ -77,7 +77,7 @@ Once connected, check out these guides:
 
 - 🎨 [WLED Configuration](WLED-Setup) - Customize effects and patterns
 - 🖼️ [GIF Content Guide](GIF-Setup) - Upload custom animations (Prism-32/64)
-- 🏠 [Smart Home Integration](Smart-Home-Setup) - Alexa & Home Assistant setup (Prism-32/64)
+- 🏠 [Smart Home Integration](Smart-Home-Setup) - Alexa & Home Assistant setup
 - 🏠 [Back to Home](Home) - Return to main wiki
 
 ---
