@@ -4,7 +4,7 @@ Transform your Prism-32 or Prism-64 into a custom animation display with GIFs, l
 
 ## 🎯 What You'll Need
 
-- **Prism-32 or Prism-64** (GIF support not available on Prism-8/16)
+- **Prism-32 or Prism-64**
 - **WiFi connection** - Make sure your device is connected [WiFi Setup Guide](WiFi‐Setup)
 - **Computer or phone** to access the GIF Player interface
 
