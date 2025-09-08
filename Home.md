@@ -7,31 +7,35 @@ Welcome to the official documentation for the Prism Audio Reactive LED Series - 
 The Prism series features four distinct cube models, each designed for different visual experiences - from compact WLED effects to high-resolution GIF displays. All models feature audio reactivity, custom colors, and that perfect gaming setup aesthetic.
 
 ## 📋 Model Lineup
+## 📋 Model Lineup
 
 ### [Audio Reactive Prism-8](Prism-8)
-- **LEDs:** 192 LEDs (3x 8x8 panels)
+- **LEDs:** 192 LEDs
+- **Size:** Compact cube design
 - **Display:** WLED effects and patterns
-- **Perfect for:** Gaming setups, desktop displays, compact spaces
+- **Perfect for:** Bedside tables, desktop displays, compact spaces
 - **Features:** Audio reactive, cube design, WLED effects
 
 ### [Audio Reactive Prism-16](Prism-16)
 - **LEDs:** 768 LEDs
+- **Size:** Large display format
 - **Display:** WLED effects and patterns
+- **Perfect for:** Bookshelves, enhanced gaming aesthetics, streaming setups
 - **Features:** Plug-and-Play • Bespoke Color & Filament • Audio Reactive
-- **Perfect for:** Enhanced gaming aesthetics, streaming setups
 
 ### [Audio Reactive Prism-32](Prism-32)
 - **LEDs:** 3,072 LEDs
+- **Size:** Compact cube design
 - **Display:** GIFs, animations, and advanced visuals
+- **Perfect for:** Bedside tables with enhanced resolution, animated content
 - **Features:** Bespoke Finish • WLED • Audio Reactive • Alexa/Home Assistant
-- **Perfect for:** High-resolution displays, animated content, smart integration
 
 ### [Audio Reactive Prism-64](Prism-64)
 - **LEDs:** 12,288 LEDs
-- **Display:** High-resolution GIFs, detailed animations, pixel art
-- **Features:** Custom Color • WLED • Alexa/Home Assistant • Premium Resolution
-- **Perfect for:** Professional setups, detailed pixel art, premium gaming rooms
-
+- **Size:** Large display format
+- **Display:** GIFs, detailed animations, pixel art
+- **Perfect for:** Bookshelves, detailed content display
+- **Features:** Custom Color • WLED • Alexa/Home Assistant • Enhanced Resolution
 ## 🔧 Quick Start Guides
 
 ### [WiFi Setup Guide](WiFi‐Setup)
