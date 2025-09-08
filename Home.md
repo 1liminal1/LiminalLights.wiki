@@ -61,8 +61,6 @@ Set up Alexa and Home Assistant integration for voice control and automation.
 ## 🛠️ Support
 
 - **Issues:** Report bugs and feature requests via [GitHub Issues](https://github.com/1liminal1/LiminalLights/issues)
-- **Discussions:** Join the community in [GitHub Discussions](https://github.com/1liminal1/LiminalLights/discussions)
-- **Wiki Contributions:** Help improve this documentation by editing pages
 
 ---
 
