@@ -37,15 +37,14 @@ The Prism series features four distinct cube models, each designed for different
 ### [WiFi Setup Guide](WiFi‐Setup)
 Learn how to connect your Prism device to your wireless network and get started with smart features.
 
+### [WLED Configuration](WLED-Setup)
+Configure WLED settings for effects, patterns, and advanced control options.
+
 ### [GIF Content Guide](GIF-Setup)
 *(Available for Prism-32 and Prism-64)*
 Learn how to upload and display custom GIFs, logos, and animations.
 
-### [WLED Configuration](WLED-Setup)
-Configure WLED settings for effects, patterns, and advanced control options.
-
 ### [Smart Home Integration](Smart-Home-Setup)
-*(Available for Prism-32 and Prism-64)*
 Set up Alexa and Home Assistant integration for voice control and automation.
 
 ## 🎵 Key Features
