@@ -14,7 +14,7 @@ The Prism series features four distinct cube models, each designed for different
 - **Size:** Compact cube design
 - **Display:** WLED effects and patterns
 - **Perfect for:** Bedside tables, desktop displays, compact spaces
-- **Features:** Audio reactive, cube design, WLED effects
+- **Features:** Audio reactive • cube design • WLED effects  
 
 ### [Audio Reactive Prism-16](Prism-16)
 - **LEDs:** 768 LEDs
