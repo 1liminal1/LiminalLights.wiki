@@ -67,7 +67,7 @@ Scan one of the QR codes below to directly download the recommended app for your
 
 If you're still experiencing problems after trying the troubleshooting steps:
 
-🐛 **[[Report an Issue](https://github.com/1liminal1/LiminalLights/issues)](https://github.com/1liminal1/LiminalLights/issues)** - We'll help you get connected!
+🐛 [Report an Issue](https://github.com/1liminal1/LiminalLights/issues) - We'll help you get connected!
 
 ---
 
