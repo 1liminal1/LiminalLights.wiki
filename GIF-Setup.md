@@ -5,14 +5,14 @@ Transform your Prism-32 or Prism-64 into a custom animation display with GIFs, l
 ## 🎯 What You'll Need
 
 - **Prism-32 or Prism-64** (GIF support not available on Prism-8/16)
-- **WiFi connection** - Make sure your device is connected ([[WiFi Setup Guide](https://claude.ai/chat/WiFi-Setup)](WiFi-Setup))
+- **WiFi connection** - Make sure your device is connected ([WiFi Setup Guide](WiFi-Setup))
 - **Computer or phone** to access the GIF Player interface
 
 ## 🔍 Step 1: Find Your GIF
 
 Start by finding a GIF you'd like to display:
 
-- 🌐 **[[Giphy.com](https://giphy.com/)](https://giphy.com/)** - Massive library of GIFs for every mood and theme
+- 🌐 **[Giphy.com](https://giphy.com/)** - Massive library of GIFs for every mood and theme
 - 🎨 **Create your own** - Use any GIF creation tool
 - 📂 **Use existing files** - Any GIF file you already have
 
@@ -20,7 +20,7 @@ Start by finding a GIF you'd like to display:
 
 All GIFs need to be resized to **128x128 pixels** for optimal display:
 
-1. 🌐 Go to **[[ezgif.com/resize](https://ezgif.com/resize)](https://ezgif.com/resize)**
+1. 🌐 Go to **[ezgif.com/resize](https://ezgif.com/resize)**
 2. 📁 Upload your chosen GIF
 3. 📐 Set dimensions to: **Width: 128** and **Height: 128**
 4. ✅ Click "Resize GIF!"
@@ -82,7 +82,7 @@ Open the WLED GIF Player interface:
 
 If you're experiencing problems with GIF setup:
 
-🐛 [[Report an Issue](https://github.com/1liminal1/LiminalLights/issues)](https://github.com/1liminal1/LiminalLights/issues) - We'll help you get your animations running!
+🐛 [Report an Issue](https://github.com/1liminal1/LiminalLights/issues) - We'll help you get your animations running!
 
 ---
 
@@ -90,9 +90,9 @@ If you're experiencing problems with GIF setup:
 
 Once you've mastered GIF setup, explore these guides:
 
-- 🎨 [[WLED Configuration](https://claude.ai/chat/WLED-Setup)](WLED-Setup) - Mix GIFs with WLED effects
-- 🏠 [[Smart Home Integration](https://claude.ai/chat/Smart-Home-Setup)](Smart-Home-Setup) - Automate your displays  
-- 🏠 [[Back to Home](https://claude.ai/chat/Home)](Home) - Return to main wiki
+- 🎨 [WLED Configuration](WLED-Setup) - Mix GIFs with WLED effects
+- 🏠 [Smart Home Integration](Smart-Home-Setup) - Automate your displays  
+- 🏠 [Back to Home](Home) - Return to main wiki
 
 ---
 
