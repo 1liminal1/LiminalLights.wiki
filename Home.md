@@ -55,10 +55,10 @@ Set up Alexa and Home Assistant integration for voice control and automation.
 
 - **Audio Reactive:** All models pulse and react to music and game audio
 - **Cube Design:** Sleek cube form factor perfect for gaming setups
-- **Visual Content:** WLED effects (8 & 16) or GIF displays (32 & 64)
+- **Visual Content:** WLED effects (8 & 16) and GIF displays (32 & 64)
 - **Gaming Aesthetic:** Designed specifically for gamers and tech enthusiasts  
 - **Custom Colors:** Bespoke color options for personalized setups
-- **Smart Integration:** Higher-end models support Alexa and Home Assistant
+- **Smart Integration:** Support for Alexa and Home Assistant
 - **Plug-and-Play:** Easy setup process for immediate visual impact
 
 ## 🛠️ Support
