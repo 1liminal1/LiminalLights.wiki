@@ -34,7 +34,7 @@ The Prism series features four distinct cube models, each designed for different
 
 ## 🔧 Quick Start Guides
 
-### [WiFi Setup Guide](WiFi-Setup)
+### [WiFi Setup Guide](WiFi–Setup)
 Learn how to connect your Prism device to your wireless network and get started with smart features.
 
 ### [GIF Content Guide](GIF-Setup)
