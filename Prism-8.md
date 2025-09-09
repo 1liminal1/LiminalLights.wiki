@@ -1,6 +1,4 @@
-Got it! Here's the corrected version:
-
-```markdown
+markdown
 # 🎮 Prism-8 LED Cube
 
 The perfect compact audio-reactive LED cube for your bedside table, desktop setup, or any space that needs a splash of synchronized lighting.
@@ -47,9 +45,6 @@ The perfect compact audio-reactive LED cube for your bedside table, desktop setu
 
 ### 2. WiFi Connection
 **📶 [Follow the WiFi Setup Guide](WiFi‐Setup)** to connect your Prism-8 to your network and unlock app control.
-```
-
-Much better - now it correctly shows the barrel connector for power and makes the USB-C warning crystal clear.
 
 ### 3. App Installation
 Download the WLED app using the QR codes in the WiFi setup guide to:
