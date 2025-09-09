@@ -24,15 +24,24 @@ The perfect compact audio-reactive LED cube for your bedside table, desktop setu
 - **🎤 Microphone** - Built-in audio detection for reactive effects
 - **💡 LED Display** - 192 individual LEDs creating stunning visual effects
 
-### ⚠️ CRITICAL FIRMWARE WARNING ⚠️
+### ⚠️ Firmware & USB-C Information
 
-**USB-C PORT IS FOR FIRMWARE FLASHING ONLY**
+**USB-C Port Usage**
 
-- **DO NOT** attempt to power the device through USB-C
-- **DO NOT** update firmware on your own - you will break the device
-- **ONLY** use firmware provided directly by support
-- **ONLY** flash firmware when explicitly directed by support
-- Unauthorized firmware updates will void warranty and may permanently damage your device
+The USB-C port is designed for firmware flashing only, not for powering the device. 
+
+**Firmware Support**
+
+Your Prism-8 comes with optimized firmware that includes pixel mapping and full functionality. While you're free to modify your device, please note:
+
+- Using non-supported firmware may break functionality like pixel mapping
+- Custom firmware installations are not covered under technical support
+- We recommend using only firmware provided by our support team to ensure optimal performance
+- If you choose to use custom firmware, you'll need to manage any issues independently
+
+**For Best Experience**
+
+Stick with the included firmware and contact support if you need updates - this ensures all features work as designed and you'll have full technical support.
 
 ## 🚀 Getting Started
 
