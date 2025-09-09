@@ -1,4 +1,4 @@
-# 🎮 Prism-8 LED Cube
+# 🎮 Prism-8 Smart Light
 
 The perfect compact audio-reactive LED cube for your bedside table, desktop setup, or any space that needs a splash of synchronized lighting.
 
