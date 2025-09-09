@@ -82,7 +82,6 @@ The built-in microphone allows your Prism-8 to:
 ### Common Issues
 
 ❌ **Device won't turn on?**
-- Check USB-C connection is secure
 - Verify power adapter is plugged into wall outlet
 - Try a different power outlet
 - Contact support if power button is unresponsive
@@ -99,10 +98,8 @@ The built-in microphone allows your Prism-8 to:
 - Reset device by unplugging for 10 seconds
 
 ❌ **Effects not working properly?**
-- Update WLED app to latest version
 - Try different effect presets
 - Adjust brightness settings
-- Reset to factory defaults if needed
 
 ## 🛡️ Care & Maintenance
 
