@@ -26,19 +26,19 @@ Presets are saved combinations of effects, colors, brightness, and settings that
 2. **Choose Your Effect** 🎭
    - Navigate to the **Effects** tab in WLED
    - Browse through 170+ available effects
-   - Every Prism is different - try various effects and see what looks amazing on yours!
+   - Everyone's taste is different - try various effects and see what looks amazing on yours!
 
 3. **Customize Settings** ⚙️
    - **Speed**: Controls how fast the animation moves
    - **Intensity**: Makes effects brighter or more dramatic
 
+🎨 **Experiment Tip**: Don't be afraid to play with the sliders! Each effect responds differently - slide them around and see what happens!
+
 4. **Save as Preset** 💾
    - Go to the **Presets** tab
    - Click the **+ Preset** button
-   - WLED will automatically name it after the effect
+   - WLED should automatically name it after the effect (or enter a name manually)
    - Click **Save**
-
-🎨 **Experiment Tip**: Don't be afraid to play with the sliders! Each effect responds differently - slide them around and see what happens!
 
 ### Creating Playlists 📝
 
@@ -46,7 +46,6 @@ Playlists let you group multiple presets together for automatic cycling:
 
 1. **Create Your Presets First** 📂
    - Make 3-5 presets you love
-   - Give them memorable names like "Fire", "Rainbow", "Matrix"
 
 2. **Set Up Playlist Cycling** 🔄
    - Create a new preset for cycling
@@ -105,17 +104,13 @@ These special color palettes make any effect respond to music, even effects that
 2. **Switch to Colors Tab** 🎨
    - Click the **Colors** tab at the top of the WLED interface
 
-3. **Find Audio Responsive Section** 🔍
-   - Scroll down through the color palettes list
-   - Look for the **Audio Responsive** section near the bottom
-
-4. **Choose Your Palette** ✨
+3. **Choose Your Palette** ✨
    - Select one of the three Audio Responsive palettes:
      - **Audio Responsive Hue**
      - **Audio Responsive Ramp** 
      - **Audio Responsive Ratio**
 
-5. **Fine-tune the Response** ⚙️
+4. **Fine-tune the Response** ⚙️
    - Adjust **Intensity** to control how much the colors react
    - Adjust **Speed** to control response timing
    - Play music and watch your effect transform!
@@ -131,7 +126,8 @@ WLED uses helpful symbols to show you what each effect does:
 
 - **♪** = **Volume Reactive** - These effects respond to how loud your music is
 - **♫** = **Frequency Reactive** - These effects respond to different musical frequencies (bass, treble, etc.)
-- **2D** = **Matrix Effects** - Designed specifically for Prism layouts like yours!
+- **2D** = **2D Effects** - Designed for single strips, but also work well on the Prism, experiment with them
+- **U+25A6** = **Matrix Effects** - Designed specifically for Prism layouts like yours!
 - **No Symbol** = **Standard Effects** - Beautiful animations that work on any setup
 
 💡 **Prism Tip**: Look for effects with **2D** in the name - these are designed specifically for your Prism's unique layout, but honestly, just try everything and see what you love!
