@@ -127,10 +127,9 @@ WLED uses helpful symbols to show you what each effect does:
 - **♪** = **Volume Reactive** - These effects respond to how loud your music is
 - **♫** = **Frequency Reactive** - These effects respond to different musical frequencies (bass, treble, etc.)
 - **2D** = **2D Effects** - Designed for single strips, but also work well on the Prism, experiment with them
-- **U+25A6** = **Matrix Effects** - Designed specifically for Prism layouts like yours!
-- **No Symbol** = **Standard Effects** - Beautiful animations that work on any setup
+- **🔲** = **Matrix Effects** - Designed specifically for Prism layouts like yours!
 
-💡 **Prism Tip**: Look for effects with **2D** in the name - these are designed specifically for your Prism's unique layout, but honestly, just try everything and see what you love!
+💡 **Prism Tip**: Look for effects with a matrix type symbol in the name - these are designed specifically for your Prism's unique layout, but honestly, just try everything and see what you love!
 
 ---
 
