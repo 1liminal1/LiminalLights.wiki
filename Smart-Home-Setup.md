@@ -1,4 +1,3 @@
-```markdown
 # 🏠 Smart Home Setup Guide
 Connect your Prism LED cube to Alexa and Home Assistant for voice control, automation, and advanced smart home features.
 
@@ -82,4 +81,3 @@ Once connected, check out these guides:
 ---
 
 *Having trouble? Don't hesitate to reach out - we're here to help! 🚀*
-```
