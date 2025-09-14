@@ -2,7 +2,7 @@
 
 The large-format audio-reactive LED cube perfect for your bookshelf, entertainment center, or any space that needs impressive visual effects with the classic WLED experience.
 
-![Prism-16 Hardware Diagram](https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Prism-16-Diagram.png)
+![Prism-16 Hardware Diagram](https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Prism-8-Diagram.png)
 
 ## 📊 Specifications
 
