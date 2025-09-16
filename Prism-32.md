@@ -2,7 +2,7 @@
 
 The perfect compact audio-reactive LED cube with enhanced resolution for your bedside table, desktop setup, featuring custom GIF support and smart home integration.
 
-![Prism-32 Hardware Diagram](https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Prism-32-Diagram.png)
+![Prism-32 Hardware Diagram](https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Prism-64-Diagram.png)
 
 ## 📊 Specifications
 
