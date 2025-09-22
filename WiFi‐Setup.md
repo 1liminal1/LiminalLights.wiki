@@ -26,12 +26,14 @@ Scan one of the QR codes below to directly download the recommended app for your
 ### iOS App 📱
 <img src="https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/iOS_WLED_App.png" alt="iOS WLED App QR Code" width="250">
 
-*Scan with your iPhone camera to download*
+[iOS WLED Native](https://apps.apple.com/au/app/wled-native/id6446207239)
+*Click the link or scan with your iPhone camera to download*
 
 ### Android App 🤖
 <img src="https://raw.githubusercontent.com/1liminal1/LiminalLights/main/docs/images/Android_WLED_App.png" alt="Android WLED App QR Code" width="250">
 
-*Scan with your Android camera to download*
+[Android WLED Native](https://play.google.com/store/apps/details?id=ca.cgagnier.wlednativeandroid)
+*Click the link or scan with your Android camera to download*
 
 ## ⚙️ Configuration Steps
 
