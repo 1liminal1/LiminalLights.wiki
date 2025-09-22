@@ -39,8 +39,8 @@ Scan one of the QR codes below to directly download the recommended app for your
 
 1. 🌐 **Connect to your home WiFi** through the app
 2. 🎨 **Choose your effects** and customize colors
-3. 🎵 **Enable audio reactivity** for music sync
-4. 🏠 **Set up smart home integration** (Prism-32 and Prism-64 only)
+3. 🎵 **Select a audio reactive effect** for music sync
+4. 🏠 **Set up smart home integration** Using Home Assistant or say, Alexa, discover devices.
 
 ## 🔧 Troubleshooting
 
