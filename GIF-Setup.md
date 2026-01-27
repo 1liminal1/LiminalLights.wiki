@@ -25,8 +25,6 @@ All Prism models can display GIFs! Choose the guide that matches your firmware v
 ### When to use:
 - You purchased your Prism **before January 20th, 2026**
 - You don't see **"PixelForge"** under Config in your WLED interface
-- You prefer the classic GIF Player interface
-- You haven't updated your firmware yet
 
 **👉 [Use the Legacy GIF Setup Guide](GIF-Setup-Legacy)**
 
