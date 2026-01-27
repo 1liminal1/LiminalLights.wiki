@@ -191,7 +191,7 @@ The best way to learn WLED is to **just start playing**! Here's how:
 
 - [WiFi‐Setup](WiFi‐Setup) - Connect your Prism to WiFi
 - [Smart-Home-Setup](Smart-Home-Setup) - Alexa & Home Assistant integration
-- [GIF-Setup](GIF-Setup) - Upload custom animations (Prism-32/64)
+- [GIF-Setup](GIF-Setup) - Upload custom animations (choose your firmware version)
 
 ---
 

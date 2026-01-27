@@ -74,7 +74,7 @@ If you're still experiencing problems after trying the troubleshooting steps:
 
 Once connected, check out these guides:
 - 🎨 [WLED Configuration](WLED-Setup) - Customize effects and patterns  
-- 🖼️ [GIF Content Guide](GIF-Setup) - Upload custom animations (Prism-32/64)
+- 🖼️ [GIF Content Guide](GIF-Setup) - Upload custom animations (choose your firmware version)
 - 📶 [WiFi Setup Guide](WiFi-Setup) - Connect your device to WiFi
 - 🏠 [Back to Home](Home) - Return to main wiki
 

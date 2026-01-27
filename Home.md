@@ -11,28 +11,28 @@ The Prism series features four distinct cube models, each designed for different
 ### [Audio Reactive Prism-8](Prism-8)
 - **LEDs:** 192 LEDs
 - **Size:** Compact cube design
-- **Display:** WLED effects and patterns
+- **Display:** WLED effects, patterns, and basic GIFs (8x8)
 - **Perfect for:** Bedside tables, desktop displays, compact spaces
-- **Features:** Audio reactive • cube design • WLED effects  
+- **Features:** Audio reactive • cube design • WLED effects
 
 ### [Audio Reactive Prism-16](Prism-16)
 - **LEDs:** 768 LEDs
 - **Size:** Large display format
-- **Display:** WLED effects and patterns
+- **Display:** WLED effects, patterns, and simple GIFs (16x16)
 - **Perfect for:** Bookshelves, enhanced gaming aesthetics, streaming setups
 - **Features:** Plug-and-Play • Bespoke Color & Filament • Audio Reactive
 
 ### [Audio Reactive Prism-32](Prism-32)
 - **LEDs:** 3,072 LEDs
 - **Size:** Compact cube design
-- **Display:** GIFs, animations, and advanced visuals
+- **Display:** GIFs, animations, and advanced visuals (32x32)
 - **Perfect for:** Bedside tables with enhanced resolution, animated content
 - **Features:** Bespoke Finish • WLED • Audio Reactive • Alexa/Home Assistant
 
 ### [Audio Reactive Prism-64](Prism-64)
 - **LEDs:** 12,288 LEDs
 - **Size:** Large display format
-- **Display:** GIFs, detailed animations, pixel art
+- **Display:** GIFs, detailed animations, pixel art (64x64)
 - **Perfect for:** Bookshelves, detailed content display
 - **Features:** Custom Color • WLED • Alexa/Home Assistant • Enhanced Resolution
 ## 🔧 Quick Start Guides
@@ -44,8 +44,7 @@ Learn how to connect your Prism device to your wireless network and get started 
 Configure WLED settings for effects, patterns, and advanced control options.
 
 ### [GIF Content Guide](GIF-Setup)
-*(Available for Prism-32 and Prism-64)*
-Learn how to upload and display custom GIFs, logos, and animations.
+Display custom GIFs, logos, and animations on your Prism (choose your firmware version).
 
 ### [Smart Home Integration](Smart-Home-Setup)
 Set up Alexa and Home Assistant integration for voice control and automation.
@@ -54,7 +53,7 @@ Set up Alexa and Home Assistant integration for voice control and automation.
 
 - **Audio Reactive:** All models pulse and react to music and game audio
 - **Cube Design:** Sleek cube form factor perfect for gaming setups
-- **Visual Content:** WLED effects (8 & 16) and GIF displays (32 & 64)
+- **Visual Content:** WLED effects and GIF displays on all models (quality varies by resolution)
 - **Gaming Aesthetic:** Designed specifically for gamers and tech enthusiasts  
 - **Custom Colors:** Bespoke color options for personalized setups
 - **Smart Integration:** Support for Alexa and Home Assistant
