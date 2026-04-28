@@ -5,7 +5,7 @@ Get your Prism LED cube connected to your wireless network and unlock smart feat
 ## 🔌 Adding Your Device to WiFi
 
 ### Step 1: Power On Your Device
-1. Make sure your Prism cube is plugged in and powered on
+1. Make sure your Prism is plugged in and powered on
 2. Wait for the device to boot up (about 30 seconds)
 
 ### Step 2: Connect to Device Access Point
@@ -18,6 +18,29 @@ Get your Prism LED cube connected to your wireless network and unlock smart feat
    - **WLED-AP** (fallback name for any model)
 
 3. 🔐 Enter the password: **wled1234**
+
+### Step 3: Open the WLED Setup Page
+1. 🌐 A setup page may pop up automatically — if it does, you're good to go!
+2. 📱 **If nothing pops up**, open your browser and go to: **`http://4.3.2.1`**
+   - 💡 *iOS users: Use Safari if the page doesn't appear automatically*
+3. You'll see the WLED welcome page with lighting controls
+
+### Step 4: Enter Your Home WiFi Details
+1. ⚙️ Tap the **Config** (gear icon) on the WLED page
+2. 📶 Select **WiFi Setup**
+3. 📝 In the first **Network name** field, enter your home WiFi name (SSID)
+4. 🔐 In the **Network password** field, enter your WiFi password
+5. 💡 Leave all other settings as default — your router will assign an IP automatically
+6. ✅ Tap **Save & Connect** at the bottom of the page
+
+> ⚠️ **Important:** Your home WiFi must be **2.4GHz** — 5GHz networks are not supported
+
+### Step 5: Reconnect to Your Home WiFi
+1. 🔄 Your Prism will reboot and connect to your home network (takes about 10 seconds)
+2. 📱 Switch your phone back to your normal home WiFi network
+3. ✅ Your Prism is now on your network and ready to use!
+
+> 💡 **Tip:** If the Prism can't connect to your WiFi, it will automatically re-open the Access Point so you can try again
 
 ## 📱 Installing and Setting Up the App
 
@@ -35,12 +58,13 @@ Scan one of the QR codes below to directly download the recommended app for your
 [Android WLED Native](https://play.google.com/store/apps/details?id=ca.cgagnier.wlednativeandroid)
 *Click the link or scan with your Android camera to download*
 
-## ⚙️ Configuration Steps
+> 💡 **Tip:** The WLED Native app will automatically discover your Prism on your network — no need to enter an IP address!
 
-1. 🌐 **Connect to your home WiFi** through the app
-2. 🎨 **Choose your effects** and customize colors
-3. 🎵 **Select a audio reactive effect** for music sync
-4. 🏠 **Set up smart home integration** Using Home Assistant or say, Alexa, discover devices.
+## ⚙️ Getting Started with Your Prism
+
+1. 🎨 **Choose your effects** and customize colors
+2. 🎵 **Select an audio reactive effect** for music sync
+3. 🏠 **Set up smart home integration** — Use Home Assistant or say "Alexa, discover devices"
 
 ## 🔧 Troubleshooting
 
@@ -48,15 +72,20 @@ Scan one of the QR codes below to directly download the recommended app for your
 
 ❌ **Can't find the Access Point?**
 - Make sure your device is powered on and within 10 feet
-- Try turning your Prism cube off and on again
+- Try turning your Prism off and on again
 - Wait 30 seconds after power-on before searching
+
+❌ **Setup page doesn't appear after connecting to AP?**
+- Open your browser and go to **`http://4.3.2.1`**
+- On iOS, make sure you're using Safari
+- Try typing the address again — don't use Google search, type it directly in the address bar
 
 ❌ **Password not working?**
 - Double-check you're entering: **wled1234** (all lowercase)
 - Make sure there are no extra spaces
 
 ❌ **App won't connect?**
-- Ensure you're connected to the Prism Access Point first
+- Ensure your phone and Prism are on the same WiFi network
 - Try force-closing and reopening the app
 - Reset your device by unplugging for 10 seconds
 
@@ -64,6 +93,11 @@ Scan one of the QR codes below to directly download the recommended app for your
 - Verify your home WiFi password is correct
 - Make sure your network is 2.4GHz (5GHz not supported)
 - Try moving closer to your router during setup
+
+❌ **Connected but can't find your Prism?**
+- Open the WLED Native app — it should discover your Prism automatically
+- Check your router's admin page for connected devices
+- If all else fails, reconnect to the Prism AP and check the WiFi Setup page for the assigned IP
 
 ## 🆘 Still Having Issues?
 
