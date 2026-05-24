@@ -60,6 +60,10 @@ Scan one of the QR codes below to directly download the recommended app for your
 
 > 💡 **Tip:** The WLED Native app will automatically discover your Prism on your network — no need to enter an IP address!
 
+> ⚠️ **Important: Do NOT update WLED if prompted!**
+>
+> If the app asks you to update your Prism's WLED firmware, **decline the update**. Your Prism comes with a specific WLED version configured for your hardware — updating can break audio reactivity, GIF display, and other custom features.
+
 ## ⚙️ Getting Started with Your Prism
 
 1. 🎨 **Choose your effects** and customize colors
