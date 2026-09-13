@@ -1,4 +1,6 @@
-# 🎮 Prism-8 Smart Light
+# 🎮 Prism-8 Smart Light — *Discontinued*
+
+> **This model is no longer sold.** This page stays up as reference for existing owners — WiFi, WLED, GIF and smart home setup all still apply, and support is unchanged. Current range: [Prism-32](Prism-32) · [Prism-64](Prism-64).
 
 The perfect compact audio-reactive LED cube for your bedside table, desktop setup, or any space that needs a splash of synchronized lighting.
 

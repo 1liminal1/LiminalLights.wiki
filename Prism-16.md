@@ -1,4 +1,6 @@
-# 🎮 Prism-16 Smart Light
+# 🎮 Prism-16 Smart Light — *Discontinued*
+
+> **This model is no longer sold.** This page stays up as reference for existing owners — WiFi, WLED, GIF and smart home setup all still apply, and support is unchanged. Current range: [Prism-32](Prism-32) · [Prism-64](Prism-64).
 
 The large-format audio-reactive LED cube perfect for your bookshelf, entertainment center, or any space that needs impressive visual effects with the classic WLED experience.
 

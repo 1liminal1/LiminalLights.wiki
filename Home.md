@@ -4,23 +4,9 @@ Welcome to the official documentation for the Prism Audio Reactive LED Series - 
 
 ## 🎮 Product Overview
 
-The Prism series features four distinct cube models, each designed for different visual experiences - from compact WLED effects to high-resolution GIF displays. All models feature audio reactivity, custom colors, and that perfect gaming setup aesthetic.
+The Prism series features cube-shaped LED displays designed for different visual experiences - from compact WLED effects to high-resolution GIF displays. All models feature audio reactivity, custom colors, and that perfect gaming setup aesthetic.
 
-## 📋 Model Lineup
-
-### [Audio Reactive Prism-8](Prism-8)
-- **LEDs:** 192 LEDs
-- **Size:** Compact cube design
-- **Display:** WLED effects, patterns, and basic GIFs (8x8)
-- **Perfect for:** Bedside tables, desktop displays, compact spaces
-- **Features:** Audio reactive • cube design • WLED effects
-
-### [Audio Reactive Prism-16](Prism-16)
-- **LEDs:** 768 LEDs
-- **Size:** Large display format
-- **Display:** WLED effects, patterns, and simple GIFs (16x16)
-- **Perfect for:** Bookshelves, enhanced gaming aesthetics, streaming setups
-- **Features:** Plug-and-Play • Bespoke Color & Filament • Audio Reactive
+## 📋 Current Range
 
 ### [Audio Reactive Prism-32](Prism-32)
 - **LEDs:** 3,072 LEDs
@@ -35,6 +21,25 @@ The Prism series features four distinct cube models, each designed for different
 - **Display:** GIFs, detailed animations, pixel art (64x64)
 - **Perfect for:** Bookshelves, detailed content display
 - **Features:** Custom Color • WLED • Alexa/Home Assistant • Enhanced Resolution
+
+## 📦 Discontinued Models
+
+These are no longer sold. Their pages stay up as reference for existing owners - all setup, firmware and support guides still apply.
+
+### [Audio Reactive Prism-8](Prism-8) — *Discontinued*
+- **LEDs:** 192 LEDs
+- **Size:** Compact cube design
+- **Display:** WLED effects, patterns, and basic GIFs (8x8)
+- **Perfect for:** Bedside tables, desktop displays, compact spaces
+- **Features:** Audio reactive • cube design • WLED effects
+
+### [Audio Reactive Prism-16](Prism-16) — *Discontinued*
+- **LEDs:** 768 LEDs
+- **Size:** Large display format
+- **Display:** WLED effects, patterns, and simple GIFs (16x16)
+- **Perfect for:** Bookshelves, enhanced gaming aesthetics, streaming setups
+- **Features:** Plug-and-Play • Bespoke Color & Filament • Audio Reactive
+
 ## 🔧 Quick Start Guides
 
 ### [WiFi Setup Guide](WiFi‐Setup)
